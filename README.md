@@ -361,7 +361,7 @@ Messages are shown to the user with `ErrorProvider`.
 
 ## 👩‍💻 Authors
 
-**Abiha Zahidi** &nbsp;•&nbsp; **Benish Seher**
+**Abiha Zahidi** &nbsp;•&nbsp; **Benish Sehar**
 
 *DBMS Lab · Semester Project*
 
@@ -371,16 +371,3 @@ Messages are shown to the user with `ErrorProvider`.
 
 ---
 
-## 🙏 Credits
-
-Photos from [Unsplash](https://unsplash.com):
-
-- [Doctor consults with patient](https://unsplash.com/photos/doctor-consults-with-patient-in-medical-office-iyeUwItlIPk) by [Vitaly Gariev](https://unsplash.com/@silverkblack)
-- [Doctor writing on a patient's chart](https://unsplash.com/photos/doctor-writing-on-a-patients-chart-8WYkI3cEZm8) by [Vitaly Gariev](https://unsplash.com/@silverkblack)
-- [A smiling doctor with glasses and stethoscope](https://unsplash.com/photos/a-smiling-doctor-with-glasses-and-stethoscope-stands-arms-crossed-XqMo4OlBnh0) by [Vitaly Gariev](https://unsplash.com/@silverkblack)
-
-- [A medication blister pack](https://unsplash.com/photos/white-and-blue-medication-pill-blister-pack-jwWtZrm67VI) by [Christine Sandu](https://unsplash.com/@lenscapewithme) (used in the app's Prescriptions screen)
-
-## 📄 License
-
-Released under the [MIT License](LICENSE). Made as part of a DBMS Lab semester project.
